@@ -42,7 +42,7 @@ All early code versions (pre-commercial) will remain open-source under `/prototy
 
 ---
 
-## 4. Prototype vs Commercial Product
+## 3. Prototype vs Commercial Product
 
 | Feature | Prototype (This Repo) | Final SaaS Version (Owned by DevKnight) |
 |---------|-----------------------|----------------------------------------|
@@ -62,7 +62,7 @@ The prototype exists as a **reference implementation**, a technical proof-of-con
 
 ---
 
-## 5. Architecture & Technology Stack  
+## 4. Architecture & Technology Stack  
 
 ```
 
@@ -102,7 +102,7 @@ Final Answer + Export + Logs
 
 ---
 
-## 6. Features  
+## 5. Features  
 
 ✅ Multi-agent collaborative reasoning  
 ✅ Agent role templates (editable in UI)  
@@ -116,7 +116,7 @@ Final Answer + Export + Logs
 
 ---
 
-## 7. Installation & Setup  
+## 6. Installation & Setup  
 
 ### 1️⃣ Clone repository
 ```bash
@@ -140,7 +140,7 @@ streamlit run app.py
 
 ---
 
-## 8. Deployment Options
+## 7. Deployment Options
 
 | Method                        | Supported              |
 | ----------------------------- | ---------------------- |
@@ -152,7 +152,7 @@ streamlit run app.py
 
 ---
 
-## 9. Folder Structure
+## 8. Folder Structure
 
 ```
 krew/
@@ -175,7 +175,7 @@ krew/
 
 ---
 
-## 10. Roadmap (Public Prototype)
+## 9. Roadmap (Public Prototype)
 
 | Stage                      | Status      |
 | -------------------------- | ----------- |
@@ -190,7 +190,7 @@ krew/
 
 ---
 
-## 11. Contribution Guidelines
+## 10. Contribution Guidelines
 
 ✅ Forks are allowed
 ✅ Pull requests welcome (prototype only)
@@ -199,7 +199,7 @@ krew/
 
 ---
 
-## 12. Legal Notice (IP Sale & Rights Transfer)
+## 11. Legal Notice (IP Sale & Rights Transfer)
 
 * **Krew was created, authored, and engineered primarily by *Adil Deokar* (99% contributor).**
 * The **commercial rights, brand usage rights, distribution rights, and SaaS licensing rights** were **sold to DevKnight (DKCDEVKNIGHT TECHNOLOGIES PRIVATE LIMITED)**.
@@ -208,7 +208,7 @@ krew/
 
 ---
 
-## 13. Credits
+## 12. Credits
 
 | Name               | Contribution                                            |
 | ------------------ | ------------------------------------------------------- |
@@ -223,7 +223,7 @@ No other parties, mentors, institutes, or organizations contributed to the codeb
 
 ---
 
-## 14. Contact & Support
+## 13. Contact & Support
 
 📩 Business / Licensing: **[adildeokar@outlook.com](mailto:adildeokar@outlook.com)**
 👤 Creator & Author (Prototype): **Adil Deokar**
@@ -233,7 +233,7 @@ No other parties, mentors, institutes, or organizations contributed to the codeb
 
 ---
 
-## 15. License
+## 14. License
 
 This repository is released under a **Custom “Open-Source Prototype License”**:
 
