@@ -36,14 +36,6 @@ All early code versions (pre-commercial) will remain open-source under `/prototy
 
 ---
 
-## 3. Ownership & Licensing Notice  
-
-| Component | Ownership | License |
-|-----------|-----------|---------|
-| **Prototype (this repo)** | Created by **Adil Deokar** | Open-source (Custom License – see §15) |
-| **All alpha builds & experimental versions** | Created by **Adil Deokar** | Open-source, archived under `/prototype/` |
-| **Final commercial SaaS version** | **Sold to DevKnight (DKCDEVKNIGHT TECHNOLOGIES PRIVATE LIMITED)** | Closed-source, commercial license |
-| **Trademark & brand “Krew” (software IP)** | Transferred to DevKnight | Legally owned & controlled by DevKnight |
 
 ✅ This repository contains **ONLY** the open-source prototype version.  
 ✅ The commercial version is **not** open-source, not hosted here, and is not permitted to be cloned, modified, or resold.  
